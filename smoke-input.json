@@ -1,0 +1,11 @@
+{
+  "keywords": ["Senior UiPath Developer"],
+  "locations": ["Remote"],
+  "profile": {"skills": ["UiPath", "Python"], "years_experience": 5},
+  "demo_mode": true,
+  "output_filename": "smoke.xlsx",
+  "send_email": false,
+  "email_to": [],
+  "email_cc": [],
+  "email_subject": "Job Hunter Results"
+}

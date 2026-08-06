@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "id": "smoke-test",
+  "name": "Smoke Test",
+  "evaluatorRefs": ["JobHunterJson"],
+  "evaluations": [
+    {"id": "demo-output", "name": "Demo export", "inputs": {"keywords": ["Senior UiPath Developer"], "locations": ["Remote"], "profile": {"skills": ["UiPath"]}, "demo_mode": true, "output_filename": "smoke.xlsx"}, "evaluationCriterias": {"JobHunterJson": {"expectedOutput": {"jobs_exported": 1}}}}
+  ]
+}

@@ -1,0 +1,325 @@
+{
+    "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+    "$id": "entry-points.json",
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "a52d0b1b-fa61-4b57-8870-466ada06cad9",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "keywords": {
+                        "examples": [
+                            [
+                                "Senior UiPath Developer"
+                            ]
+                        ],
+                        "items": {
+                            "type": "string"
+                        },
+                        "minItems": 1,
+                        "title": "Keywords",
+                        "type": "array"
+                    },
+                    "locations": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "title": "Locations",
+                        "type": "array"
+                    },
+                    "work_modes": {
+                        "items": {
+                            "enum": [
+                                "remote",
+                                "hybrid",
+                                "onsite"
+                            ],
+                            "type": "string"
+                        },
+                        "title": "Work Modes",
+                        "type": "array"
+                    },
+                    "experience_level": {
+                        "default": "",
+                        "title": "Experience Level",
+                        "type": "string"
+                    },
+                    "profile": {
+                        "properties": {
+                            "skills": {
+                                "items": {
+                                    "type": "string"
+                                },
+                                "title": "Skills",
+                                "type": "array"
+                            },
+                            "years_experience": {
+                                "minimum": 0,
+                                "type": "number"
+                            },
+                            "summary": {
+                                "default": "",
+                                "title": "Summary",
+                                "type": "string"
+                            }
+                        },
+                        "title": "CandidateProfile",
+                        "type": "object"
+                    },
+                    "max_results": {
+                        "default": 10,
+                        "maximum": 50,
+                        "minimum": 1,
+                        "title": "Max Results",
+                        "type": "integer"
+                    },
+                    "output_filename": {
+                        "default": "job_hunter_results.xlsx",
+                        "title": "Output Filename",
+                        "type": "string"
+                    },
+                    "demo_mode": {
+                        "default": false,
+                        "title": "Demo Mode",
+                        "type": "boolean"
+                    },
+                    "send_email": {
+                        "default": false,
+                        "title": "Send Email",
+                        "type": "boolean"
+                    },
+                    "email_to": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "title": "Email To",
+                        "type": "array"
+                    },
+                    "email_cc": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "title": "Email Cc",
+                        "type": "array"
+                    },
+                    "email_subject": {
+                        "default": "Job Hunter Results",
+                        "title": "Email Subject",
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "keywords"
+                ]
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "workbook_path": {
+                        "title": "Workbook Path",
+                        "type": "string"
+                    },
+                    "jobs_found": {
+                        "title": "Jobs Found",
+                        "type": "integer"
+                    },
+                    "jobs_exported": {
+                        "title": "Jobs Exported",
+                        "type": "integer"
+                    },
+                    "results": {
+                        "items": {
+                            "properties": {
+                                "job_title": {
+                                    "default": "Unknown",
+                                    "title": "Job Title",
+                                    "type": "string"
+                                },
+                                "company": {
+                                    "default": "Unknown",
+                                    "title": "Company",
+                                    "type": "string"
+                                },
+                                "location": {
+                                    "default": "Not specified",
+                                    "title": "Location",
+                                    "type": "string"
+                                },
+                                "remote_status": {
+                                    "default": "Unknown",
+                                    "title": "Remote Status",
+                                    "type": "string"
+                                },
+                                "salary": {
+                                    "default": "Not disclosed",
+                                    "title": "Salary",
+                                    "type": "string"
+                                },
+                                "required_skills": {
+                                    "items": {
+                                        "type": "string"
+                                    },
+                                    "title": "Required Skills",
+                                    "type": "array"
+                                },
+                                "experience": {
+                                    "default": "Not specified",
+                                    "title": "Experience",
+                                    "type": "string"
+                                },
+                                "job_description": {
+                                    "default": "",
+                                    "title": "Job Description",
+                                    "type": "string"
+                                },
+                                "posting_date": {
+                                    "default": "Not specified",
+                                    "title": "Posting Date",
+                                    "type": "string"
+                                },
+                                "apply_url": {
+                                    "default": "",
+                                    "title": "Apply Url",
+                                    "type": "string"
+                                },
+                                "summary": {
+                                    "default": "",
+                                    "title": "Summary",
+                                    "type": "string"
+                                },
+                                "match_score": {
+                                    "default": 0,
+                                    "maximum": 100,
+                                    "minimum": 0,
+                                    "title": "Match Score",
+                                    "type": "integer"
+                                },
+                                "match_explanation": {
+                                    "default": "",
+                                    "title": "Match Explanation",
+                                    "type": "string"
+                                },
+                                "status": {
+                                    "default": "New",
+                                    "title": "Status",
+                                    "type": "string"
+                                },
+                                "notes": {
+                                    "default": "",
+                                    "title": "Notes",
+                                    "type": "string"
+                                }
+                            },
+                            "title": "JobAnalysis",
+                            "type": "object"
+                        },
+                        "title": "Results",
+                        "type": "array"
+                    },
+                    "warnings": {
+                        "items": {
+                            "type": "string"
+                        },
+                        "title": "Warnings",
+                        "type": "array"
+                    },
+                    "email_sent": {
+                        "default": false,
+                        "title": "Email Sent",
+                        "type": "boolean"
+                    },
+                    "email_status": {
+                        "default": "Not requested",
+                        "title": "Email Status",
+                        "type": "string"
+                    },
+                    "completed_on": {
+                        "format": "date",
+                        "title": "Completed On",
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "workbook_path",
+                    "jobs_found",
+                    "jobs_exported"
+                ]
+            },
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "__start__",
+                        "name": "__start__",
+                        "type": "__start__",
+                        "subgraph": null,
+                        "metadata": {}
+                    },
+                    {
+                        "id": "discover_jobs",
+                        "name": "discover_jobs",
+                        "type": "node",
+                        "subgraph": null,
+                        "metadata": {}
+                    },
+                    {
+                        "id": "analyze_jobs",
+                        "name": "analyze_jobs",
+                        "type": "node",
+                        "subgraph": null,
+                        "metadata": {}
+                    },
+                    {
+                        "id": "export_results",
+                        "name": "export_results",
+                        "type": "node",
+                        "subgraph": null,
+                        "metadata": {}
+                    },
+                    {
+                        "id": "send_email",
+                        "name": "send_email",
+                        "type": "node",
+                        "subgraph": null,
+                        "metadata": {}
+                    },
+                    {
+                        "id": "__end__",
+                        "name": "__end__",
+                        "type": "__end__",
+                        "subgraph": null,
+                        "metadata": {}
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "__start__",
+                        "target": "discover_jobs",
+                        "label": null
+                    },
+                    {
+                        "source": "analyze_jobs",
+                        "target": "export_results",
+                        "label": null
+                    },
+                    {
+                        "source": "discover_jobs",
+                        "target": "analyze_jobs",
+                        "label": null
+                    },
+                    {
+                        "source": "export_results",
+                        "target": "send_email",
+                        "label": null
+                    },
+                    {
+                        "source": "send_email",
+                        "target": "__end__",
+                        "label": null
+                    }
+                ]
+            }
+        }
+    ]
+}

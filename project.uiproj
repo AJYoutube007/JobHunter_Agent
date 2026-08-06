@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Agent",
+  "Name": "job_hunter_agent",
+  "Description": "job_hunter_agent",
+  "MainFile": null
+}

@@ -1,0 +1,20 @@
+[project]
+name = "job_hunter_agent"
+version = "0.0.9"
+description = "job_hunter_agent"
+authors = [{ name = "John Doe", email = "john.doe@myemail.com" }]
+
+dependencies = [
+    "firecrawl-py>=4.0,<5.0",
+    "langgraph>=1.1.8",
+    "openpyxl>=3.1,<4.0",
+    "python-dotenv>=1.0,<2.0",
+    "uipath-langchain[bedrock,vertex]>=0.15,<0.16",
+]
+
+requires-python = ">=3.11,<3.14"
+
+[dependency-groups]
+dev = [
+    "uipath-dev>=0.0.84",
+]

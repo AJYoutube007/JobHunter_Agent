@@ -1,0 +1,15 @@
+{
+  "keywords": ["Senior UiPath Developer"],
+  "locations": ["Bengaluru"],
+  "work_modes": ["remote", "hybrid"],
+  "max_results": 10,
+  "profile": {
+    "skills": ["UiPath", "Python", "LangGraph"],
+    "years_experience": 6
+  },
+  "send_email": true,
+  "email_to": ["jagtapabhi13@gmail.com"],
+  "email_cc": [],
+  "email_subject": "Job Hunter Results"
+}
+

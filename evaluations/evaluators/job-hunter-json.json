@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "id": "JobHunterJson",
+  "evaluatorTypeId": "uipath-json-similarity",
+  "evaluatorConfig": {"name": "JobHunterJson"}
+}
